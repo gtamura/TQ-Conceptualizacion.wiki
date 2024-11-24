@@ -19,5 +19,7 @@ Nota: el Análisis general de alistamiento (lo que llaman el análisis de capaci
 7. Desarrollo
 
 7.1 MVP
+
 7.2 Iteración 1
+
 7.2 Iteración 2

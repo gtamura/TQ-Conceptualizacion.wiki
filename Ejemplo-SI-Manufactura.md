@@ -1,6 +1,6 @@
 # TQ-Conceptualizacion
 
-## Descripción de repositorios para SI por Área Funcional de TQ
+## SI del Área Manufactura
 
 ### 1. Objetivo Misional del Área (relativo a toda la organización)
 

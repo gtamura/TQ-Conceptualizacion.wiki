@@ -7,6 +7,7 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ### 2. Estructura Organizacional del Área y Responsabilidades
 
+![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Screenshot_2024-11-24_11-58-56.png)
 
 
 ### 3. Principales actividades o problemas del día a día del Área

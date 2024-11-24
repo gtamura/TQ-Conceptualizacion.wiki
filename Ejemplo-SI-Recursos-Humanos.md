@@ -1,6 +1,6 @@
 # TQ-Conceptualizacion
 
-## SI del Área Manufactura
+## SI del Área Recursos Humanos
 
 ### 1. Objetivo Misional del Área (relativo a toda la organización)
 Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz y comprometida, que sienta orgullo de pertenecer, desee permanecer y entregue resultados excepcionales
@@ -11,6 +11,11 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 
 ### 3. Principales actividades o problemas del día a día del Área
+
+Transformación Social
+
+Comunicación Interna
+
 
 ### 4. Temporalidad de actividades (períodos de tiempo)
 

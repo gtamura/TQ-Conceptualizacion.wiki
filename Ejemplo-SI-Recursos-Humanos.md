@@ -14,7 +14,11 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 Transformación Social
 
+https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TransfSocial.png
+
 Comunicación Interna
+https://github.com/gtamura/TQ-Conceptualizacion/blob/main/ComInterna.png
+
 
 
 ### 4. Temporalidad de actividades (períodos de tiempo)

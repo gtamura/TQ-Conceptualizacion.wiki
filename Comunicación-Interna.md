@@ -1,0 +1,1 @@
+![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/ComInterna.png)

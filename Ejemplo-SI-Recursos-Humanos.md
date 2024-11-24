@@ -12,9 +12,9 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ### 3. Principales actividades o problemas del día a día del Área
 
-* [Transformacion Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
+* [Transformación Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
 
-* Comunicación Interna
+* [Comunicación Interna](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Comunicaci%C3%B3n-Interna)
 
 
 ### 4. Temporalidad o interdependencia entre las principales actividades (si las hay)

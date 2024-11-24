@@ -12,16 +12,16 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ### 3. Principales actividades o problemas del día a día del Área
 
-Transformación Social
+* Transformación Social
+![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TransfSocial.png)
 
-https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TransfSocial.png
-
-Comunicación Interna
-https://github.com/gtamura/TQ-Conceptualizacion/blob/main/ComInterna.png
-
+*Comunicación Interna
+![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/ComInterna.png)
 
 
-### 4. Temporalidad de actividades (períodos de tiempo)
+
+### 4. Temporalidad o interdependencia entre las principales actividades (si las hay)
+
 
 ### 5. Roadmap y priorización propuestos
 

@@ -3,16 +3,17 @@
 ## SI del Área Manufactura
 
 ### 1. Objetivo Misional del Área (relativo a toda la organización)
+Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz y comprometida, que sienta orgullo de pertenecer, desee permanecer y entregue resultados excepcionales
 
-### 2. Estructura Organizacional del Área
+### 2. Estructura Organizacional del Área y Responsabilidades
 
-### 3. Responsabilidades o Funciones
 
-### 4. Principales actividades o problemas del día a día del Área
 
-### 5. Temporalidad de actividades (períodos de tiempo)
+### 3. Principales actividades o problemas del día a día del Área
 
-### 6. Roadmap y priorización propuestos
+### 4. Temporalidad de actividades (períodos de tiempo)
+
+### 5. Roadmap y priorización propuestos
 
 Nota: el Análisis general de alistamiento (lo que llaman el análisis de capacidades TQ, que incluye la estimación de timpos y costos, se surtiría en el proceso de Análisis de los ISIs) 
 

@@ -1,4 +1,4 @@
-# TQ-Conceptualizacion
+# Conceptualizacion de Sistemas de Información
 
 ## Descripción de repositorios para SI por Área Funcional de TQ
 

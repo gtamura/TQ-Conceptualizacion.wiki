@@ -5,16 +5,19 @@
 ### 1. Objetivo Misional del Área (relativo a la organización)
 Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz y comprometida, que sienta orgullo de pertenecer, desee permanecer y entregue resultados excepcionales
 
-### 2. Estructura Organizacional del Área y Responsabilidades
+### 2. Factores estratégicos y responsabilidades por nivel
 
 ![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Screenshot_2024-11-24_11-58-56.png)
 
-
-### 3. Principales actividades o cuestiones a resolver día a día y análisis general de alistamiento (lo que llaman el análisis de capacidades TQ). Incluye temporalidad o interdependencia entre las principales actividades (si las hay)
+## 2.1 Responsabilidades siguientes niveles
 
 * [Transformación Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
 
 * [Comunicación Interna](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Comunicaci%C3%B3n-Interna)
+
+### 3. Principales actividades o cuestiones a resolver día a día y análisis general de alistamiento (lo que llaman el análisis de capacidades TQ). Incluye temporalidad o interdependencia entre las principales actividades (si las hay)
+
+
 
 
 ### 4. Roadmap y priorización propuestos - Planeación de desarrollo
@@ -30,6 +33,12 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 5.1 MVP: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
+5.1.1 MVP puesta en producción
+
 5.2 Iteración 1: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
-5.2 Iteración 2: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
+5.2.1 Iteración 1: puesta en producción
+
+
+### 6. Estado de despliegue y operación actual
+

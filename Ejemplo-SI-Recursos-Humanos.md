@@ -10,7 +10,7 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 ![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Screenshot_2024-11-24_11-58-56.png)
 
 
-### 3. Principales actividades o cuestiones a resolver día a día
+### 3. Principales actividades o cuestiones a resolver día a día y análisis general de alistamiento (lo que llaman el análisis de capacidades TQ)
 
 * [Transformación Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
 
@@ -19,16 +19,12 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ### 4. Temporalidad o interdependencia entre las principales actividades (si las hay)
 
-### 5. Roadmap y priorización propuestos
+### 5. Roadmap y priorización propuestos - Planeación de desarrollo
 
-### 6. Análisis general de alistamiento (lo que llaman el análisis de capacidades TQ)
+### 6. Desarrollo por proyectos
 
-### 7. Planeación de desarrollo
+6.1 MVP: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
-### 8. Desarrollo por proyectos
+6.2 Iteración 1: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
-8.1 MVP: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
-
-8.2 Iteración 1: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
-
-8.2 Iteración 2: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
+6.2 Iteración 2: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)

@@ -20,9 +20,9 @@
 
 8.1 MVP: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
-8.2 Iteración 1
+8.2 Iteración 1: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
-8.2 Iteración 2
+8.2 Iteración 2: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
 
 ### Ejemplo

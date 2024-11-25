@@ -21,9 +21,7 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ### 5. Roadmap y priorización propuestos
 
-### 6. Análisis general de alistamiento (lo que llaman el análisis de capacidades TQ, que incluye la estimación de tiempos y costos, se surtiría en el proceso de Análisis de los ISIs) 
-
-Nota: el Análisis general de alistamiento (lo que llaman el análisis de capacidades TQ, que incluye la estimación de timpos y costos, se surtiría en el proceso de Análisis de los ISIs) 
+### 6. Análisis general de alistamiento, viabilidad y planeación de desarrollo (lo que llaman el análisis de capacidades TQ, que incluye la estimación de tiempos y costos, se surtiría en el proceso de Análisis de los ISIs) 
 
 ### 7. Desarrollo
 

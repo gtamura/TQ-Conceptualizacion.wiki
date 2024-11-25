@@ -8,7 +8,7 @@
 
 ### 3. Principales actividades o cuestiones a resolver día a día
 
-### 4. Temporalidad de actividades (períodos de tiempo)
+### 4. Temporalidad o interdependencia entre las principales actividades (si las hay)
 
 ### 5. Roadmap y priorización propuestos
 

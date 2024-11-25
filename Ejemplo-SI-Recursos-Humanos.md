@@ -19,6 +19,13 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ### 4. Roadmap y priorización propuestos - Planeación de desarrollo
 
+* MVP: Marzo 2025
+* Incremento 1: Mayo 2025
+* Incremento 2: Julio 2025
+
+![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/RRHH-Roadmap-CI.png)
+
+
 ### 5. Desarrollo por proyectos
 
 5.1 MVP: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)

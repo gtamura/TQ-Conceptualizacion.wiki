@@ -25,4 +25,4 @@
 8.2 Iteración 2: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
 
-### Ejemplo
+### [Ejemplo SI](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Ejemplo-SI-Recursos-Humanos)

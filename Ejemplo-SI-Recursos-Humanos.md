@@ -21,12 +21,14 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ### 5. Roadmap y priorización propuestos
 
-### 6. Análisis general de alistamiento, viabilidad y planeación de desarrollo (lo que llaman el análisis de capacidades TQ, que incluye la estimación de tiempos y costos, se surtiría en el proceso de Análisis de los ISIs) 
+### 6. Análisis general de alistamiento (lo que llaman el análisis de capacidades TQ)
 
-### 7. Desarrollo
+### 7. Planeación de desarrollo
 
-7.1 MVP
+### 8. Desarrollo por proyectos
 
-7.2 Iteración 1
+8.1 MVP: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
-7.2 Iteración 2
+8.2 Iteración 1
+
+8.2 Iteración 2

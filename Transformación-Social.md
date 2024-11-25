@@ -1,6 +1,14 @@
-Misión, estructura y responsabilidades de la subárea
+# **Misión y estructura de la subárea**
 
-![https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TransfSocial.png](Estructura subárea Transformación Social)
+![Estructura](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TransfSocial.png)
+
+# **Principales responsabilidades**
+
+![Responsabilidades](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TranfSocial-Responsabilidades.png)
+
+![Responsabilidades2](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TranfSocial-Responsabilidades2.png)
 
 
-Principales funciones
+# **Análisis de Alistamiento**
+
+![Responsabilidades2](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TranfSocial-Alistamiento.png)

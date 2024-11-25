@@ -9,7 +9,7 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Screenshot_2024-11-24_11-58-56.png)
 
-## 2.1 Responsabilidades siguientes niveles
+### 2.1 Sub-responsabilidades 
 
 * [Transformación Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
 

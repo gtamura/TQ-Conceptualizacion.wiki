@@ -1,6 +1,12 @@
-# **Misión y estructura de la subárea**
+# **Misión, Estructura y MOMA del Factor Estratégico (subárea): Transformación Social**
+
+# **Misión y estructura**
 
 ![Estructura](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TransfSocial.png)
+
+# **MOMA**
+
+![Estructura](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TransfSocial-MOMA.png)
 
 # **Principales responsabilidades**
 

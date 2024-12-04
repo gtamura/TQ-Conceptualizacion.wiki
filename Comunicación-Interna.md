@@ -1,6 +1,13 @@
-# **Misión y estructura de la subárea**
+# **Misión, Estructura y MOMA del Factor Estratégico (subárea): Comunicación Interna**
+
+# **Misión y estructura**
 
 ![Estructura](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/ComInterna.png)
+
+# **MOMA**
+
+![Estructura](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/ComInterna-MOMA.png)
+
 
 # **Principales responsabilidades**
 

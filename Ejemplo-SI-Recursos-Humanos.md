@@ -9,14 +9,17 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Screenshot_2024-11-24_11-58-56.png)
 
-### 2.1 Sub-responsabilidades 
+### 2.1 MOMA
+
+### 2.2 Sub-responsabilidades 
 
 * [Transformación Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
 
 * [Comunicación Interna](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Comunicaci%C3%B3n-Interna)
 
-### 3. Principales actividades o cuestiones a resolver día a día y análisis general de alistamiento (lo que llaman el análisis de capacidades TQ). Incluye temporalidad o interdependencia entre las principales actividades (si las hay)
+### 3. Definición de Productos de Software para Soportar el Sistema de Información
 
+Principales actividades o cuestiones a resolver día a día y análisis general de alistamiento (lo que llaman el análisis de capacidades TQ). Incluye temporalidad o interdependencia entre las principales actividades (si las hay)
 
 
 

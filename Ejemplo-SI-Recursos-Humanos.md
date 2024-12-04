@@ -9,13 +9,11 @@ Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz
 
 ![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Screenshot_2024-11-24_11-58-56.png)
 
-### 2.1 MOMA
+### 2.1 MOMA y Sub-responsabilidades por Factor Estratégico 
 
-### 2.2 Sub-responsabilidades 
+* Factor Estratégico 1: [Transformación Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
 
-* [Transformación Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
-
-* [Comunicación Interna](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Comunicaci%C3%B3n-Interna)
+* Factor Estratégico 2: [Comunicación Interna](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Comunicaci%C3%B3n-Interna)
 
 ### 3. Definición de Productos de Software para Soportar el Sistema de Información
 
@@ -23,7 +21,7 @@ Principales actividades o cuestiones a resolver día a día y análisis general 
 
 
 
-### 4. Roadmap y priorización propuestos - Planeación de desarrollo
+### 4. Roadmap por Producto de Software - Priorización y Planeación de Desarrollo
 
 * MVP: Marzo 2025
 * Incremento 1: Mayo 2025
@@ -32,7 +30,7 @@ Principales actividades o cuestiones a resolver día a día y análisis general 
 ![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/RRHH-Roadmap-CI.png)
 
 
-### 5. Desarrollo por proyectos
+### 5. Desarrollo de Productos de Software por Proyectos
 
 5.1 MVP: alcance, viabilidad (incluyendo estimación de tiempos y costos, que se surte en el proceso de Análisis de los ISIs)
 
@@ -43,5 +41,5 @@ Principales actividades o cuestiones a resolver día a día y análisis general 
 5.2.1 Iteración 1: puesta en producción
 
 
-### 6. Estado de despliegue y operación actual
+### 6. Estado de Despliegue y Operación Actual por Producto de Software
 

@@ -14,10 +14,6 @@ Garantizar inventarios de todo el catálogo de productos de acuerdo a la planeac
 ### 2.1 MOMA y Sub-responsabilidades por Factor Estratégico 
 
 * Visión General Factores Estratégicos: [Operaciones-General](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Operaciones%E2%80%90General)
-[https://github.com/gtamura/TQ-Conceptualizacion/wiki/Operaciones%E2%80%90General](Visión General Factores Estratégicos)
-
-
-* Factor Estratégico 1: [Transformación Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
 
 
 

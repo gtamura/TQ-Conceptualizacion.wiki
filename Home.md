@@ -37,4 +37,6 @@ Principales actividades o cuestiones a resolver día a día y análisis general 
 
 
 
-### [Ejemplo SI](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Ejemplo-SI-Recursos-Humanos)
+### [SI Recursos Humanos](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Ejemplo-SI-Recursos-Humanos)
+
+### [SI Operaciones](https://github.com/gtamura/TQ-Conceptualizacion/wiki/SI-de-Operaciones)

@@ -16,4 +16,4 @@
 
 # **Análisis de Alistamiento**
 
-![Responsabilidades2](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/TranfSocial-Alistamiento.png)
+![Alistamiento](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Operaciones-WIP.png)

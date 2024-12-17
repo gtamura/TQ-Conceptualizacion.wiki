@@ -3,17 +3,18 @@
 ## SI del Área Operaciones
 
 ### 1. Objetivo Misional del Área (relativo a la organización)
-Contribuir a generar ventaja competitiva a TQ a través de proveerle gente capaz y comprometida, que sienta orgullo de pertenecer, desee permanecer y entregue resultados excepcionales
+Garantizar inventarios de todo el catálogo de productos de acuerdo a la planeación de ventas y mediante la óptima operación de las línea de producción y su coordinación con las demás áreas de la organización.
 
 ### 2. Factores estratégicos y responsabilidades por nivel
 
-![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Screenshot_2024-11-24_11-58-56.png)
+![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Operaciones-AreasEstrategicas.png)
+
 
 ### 2.1 MOMA y Sub-responsabilidades por Factor Estratégico 
 
-* Factor Estratégico 1: [Transformación Social](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Transformaci%C3%B3n-Social)
+General
 
-* Factor Estratégico 2: [Comunicación Interna](https://github.com/gtamura/TQ-Conceptualizacion/wiki/Comunicaci%C3%B3n-Interna)
+
 
 ### 3. Definición de Productos de Software para Soportar el Sistema de Información
 
@@ -27,8 +28,7 @@ Principales actividades o cuestiones a resolver día a día y análisis general 
 * Incremento 1: Mayo 2025
 * Incremento 2: Julio 2025
 
-![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/RRHH-Roadmap-CI.png)
-
+![](https://github.com/gtamura/TQ-Conceptualizacion/blob/main/Operaciones-Roadmap.png)
 
 ### 5. Desarrollo de Productos de Software por Proyectos
 
